@@ -1,0 +1,86 @@
+[
+    {
+        "name": { "common": "United States" },
+        "capital": ["Washington, D.C."],
+        "flags": { "png": "https://flagcdn.com/w320/us.png" },
+        "currencies": { "USD": { "name": "United States dollar", "symbol": "$" } },
+        "cca3": "USA"
+    },
+    {
+        "name": { "common": "France" },
+        "capital": ["Paris"],
+        "flags": { "png": "https://flagcdn.com/w320/fr.png" },
+        "currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+        "cca3": "FRA"
+    },
+    {
+        "name": { "common": "Japan" },
+        "capital": ["Tokyo"],
+        "flags": { "png": "https://flagcdn.com/w320/jp.png" },
+        "currencies": { "JPY": { "name": "Japanese yen", "symbol": "¥" } },
+        "cca3": "JPN"
+    },
+    {
+        "name": { "common": "Brazil" },
+        "capital": ["Brasília"],
+        "flags": { "png": "https://flagcdn.com/w320/br.png" },
+        "currencies": { "BRL": { "name": "Brazilian real", "symbol": "R$" } },
+        "cca3": "BRA"
+    },
+    {
+        "name": { "common": "Egypt" },
+        "capital": ["Cairo"],
+        "flags": { "png": "https://flagcdn.com/w320/eg.png" },
+        "currencies": { "EGP": { "name": "Egyptian pound", "symbol": "E£" } },
+        "cca3": "EGY"
+    },
+    {
+        "name": { "common": "Germany" },
+        "capital": ["Berlin"],
+        "flags": { "png": "https://flagcdn.com/w320/de.png" },
+        "currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+        "cca3": "DEU"
+    },
+    {
+        "name": { "common": "India" },
+        "capital": ["New Delhi"],
+        "flags": { "png": "https://flagcdn.com/w320/in.png" },
+        "currencies": { "INR": { "name": "Indian rupee", "symbol": "₹" } },
+        "cca3": "IND"
+    },
+    {
+        "name": { "common": "Australia" },
+        "capital": ["Canberra"],
+        "flags": { "png": "https://flagcdn.com/w320/au.png" },
+        "currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+        "cca3": "AUS"
+    },
+    {
+        "name": { "common": "Canada" },
+        "capital": ["Ottawa"],
+        "flags": { "png": "https://flagcdn.com/w320/ca.png" },
+        "currencies": { "CAD": { "name": "Canadian dollar", "symbol": "$" } },
+        "cca3": "CAN"
+    },
+    {
+        "name": { "common": "United Kingdom" },
+        "capital": ["London"],
+        "flags": { "png": "https://flagcdn.com/w320/gb.png" },
+        "currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+        "cca3": "GBR"
+    },
+    {
+        "name": { "common": "China" },
+        "capital": ["Beijing"],
+        "flags": { "png": "https://flagcdn.com/w320/cn.png" },
+        "currencies": { "CNY": { "name": "Chinese yuan", "symbol": "¥" } },
+        "cca3": "CHN"
+    },
+    {
+        "name": { "common": "Russia" },
+        "capital": ["Moscow"],
+        "flags": { "png": "https://flagcdn.com/w320/ru.png" },
+        "currencies": { "RUB": { "name": "Russian ruble", "symbol": "₽" } },
+        "cca3": "RUS"
+    }
+]
